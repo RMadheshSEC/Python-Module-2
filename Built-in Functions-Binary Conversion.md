@@ -18,3 +18,4 @@ print(bin(a))
 <img width="1920" height="1080" alt="Screenshot 2026-12-11 183302" src="https://github.com/user-attachments/assets/2701a90e-55b9-4c88-a067-77bc56fea87b" />
 
 ## Result
+The program converted 16 to binary using bin(), which returns 0b10000.
