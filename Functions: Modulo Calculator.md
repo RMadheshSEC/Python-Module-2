@@ -1,3 +1,4 @@
+
 # Functions in Python: Modulo Calculator
 
 ## 🎯 Aim
@@ -22,6 +23,6 @@ result(a, b)
 ```
 
 ## Output
-
+<img width="1920" height="1080" alt="Screenshot 2026-12-11 183405" src="https://github.com/user-attachments/assets/d51a0103-0e6f-4d2d-9287-288a64dae79f" />
 ## Result
 The function result(a, b) returned the remainder of 17 ÷ 5, which is 2.
